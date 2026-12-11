@@ -14,11 +14,11 @@ x install kubelogin
 
 ## Code insight
 
-Total: **13,475** lines of code across **117** files in the top 5 languages.
+Total: **13,674** lines of code across **117** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 10,985 | 684 | 1,449 | 102 |
+| Go | 11,184 | 691 | 1,458 | 102 |
 | Yaml | 2,362 | 0 | 0 | 10 |
 | Makefile | 81 | 3 | 18 | 2 |
 | Sh | 26 | 6 | 10 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.2.22` (2026-10-24)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 589 · **Forks**: 131 · **Open issues**: 222 · **Contributors**: 3,080
+- **Stars**: 589 · **Forks**: 131 · **Open issues**: 222 · **Contributors**: 3,083
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 369 · **Open PRs**: 15 · **Closed issues**: 196 · **Open issues**: 26 · **Commits**: 378
+- **Releases**: 66 · **Merged PRs**: 371 · **Open PRs**: 15 · **Closed issues**: 197 · **Open issues**: 25 · **Commits**: 380
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 3 | 4 | 0 | 0 | 3 |
-| last60d | 2026-10-11 | 1 | 11 | 8 | 0 | 0 | 13 |
-| 90d | 2026-09-11 | 3 | 20 | 8 | 1 | 0 | 24 |
-| last180d | 2026-06-13 | 4 | 44 | 11 | 3 | 0 | 45 |
-| 360d | 2025-12-15 | 9 | 73 | 12 | 10 | 2 | 73 |
-| last720d | 2024-12-20 | 25 | 141 | 15 | 41 | 6 | 146 |
+| 30d | 2026-11-11 | 0 | 5 | 4 | 0 | 0 | 5 |
+| last60d | 2026-10-12 | 1 | 13 | 8 | 0 | 0 | 15 |
+| 90d | 2026-09-12 | 3 | 22 | 8 | 1 | 0 | 26 |
+| last180d | 2026-06-14 | 4 | 46 | 11 | 3 | 0 | 47 |
+| 360d | 2025-12-16 | 9 | 75 | 12 | 10 | 2 | 75 |
+| last720d | 2024-12-21 | 25 | 143 | 15 | 42 | 5 | 148 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for kubelogin lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:03:41Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:03:28Z._
