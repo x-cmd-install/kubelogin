@@ -14,11 +14,11 @@ x install kubelogin
 
 ## Code insight
 
-Total: **13,674** lines of code across **117** files in the top 5 languages.
+Total: **13,799** lines of code across **117** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,184 | 691 | 1,458 | 102 |
+| Go | 11,309 | 696 | 1,482 | 102 |
 | Yaml | 2,362 | 0 | 0 | 10 |
 | Makefile | 81 | 3 | 18 | 2 |
 | Sh | 26 | 6 | 10 | 2 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.2.22` (2026-10-24)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-17
 - **Assets in release**: 17
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 371 · **Open PRs**: 14 · **Closed issues**: 197 · **Open issues**: 25 · **Commits**: 380
+- **Releases**: 66 · **Merged PRs**: 372 · **Open PRs**: 13 · **Closed issues**: 197 · **Open issues**: 25 · **Commits**: 381
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 4 | 2 | 0 | 0 | 4 |
-| last60d | 2026-10-17 | 1 | 11 | 7 | 0 | 0 | 15 |
-| 90d | 2026-09-17 | 3 | 21 | 7 | 1 | 0 | 24 |
-| last180d | 2026-06-19 | 4 | 40 | 10 | 2 | 0 | 38 |
-| 360d | 2025-12-21 | 9 | 75 | 11 | 10 | 2 | 75 |
-| last720d | 2024-12-26 | 25 | 143 | 14 | 42 | 5 | 148 |
+| 30d | 2026-11-17 | 0 | 5 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-18 | 1 | 12 | 6 | 0 | 0 | 16 |
+| 90d | 2026-09-18 | 3 | 22 | 6 | 1 | 0 | 25 |
+| last180d | 2026-06-20 | 4 | 41 | 9 | 2 | 0 | 39 |
+| 360d | 2025-12-22 | 9 | 76 | 10 | 10 | 2 | 76 |
+| last720d | 2024-12-27 | 25 | 142 | 13 | 42 | 5 | 149 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for kubelogin lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:34:30Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:27:00Z._
