@@ -42,8 +42,8 @@ x install kubelogin
 
 ## 发布
 
-- **最新版本**: `v0.2.22` (2026-10-24)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v0.2.23` (2026-12-18)
+- **最近提交**: 2026-12-18
 - **Release 含资产**: 17 个
 
 ## 流行度
@@ -52,40 +52,40 @@ x install kubelogin
 
 ## 累计统计
 
-- **发布数**: 66 · **已合并 PR**: 372 · **开放 PR**: 13 · **已关闭 issue**: 197 · **开放 issue**: 25 · **提交数**: 381
+- **发布数**: 67 · **已合并 PR**: 376 · **开放 PR**: 11 · **已关闭 issue**: 197 · **开放 issue**: 25 · **提交数**: 385
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 5 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-19 | 1 | 12 | 6 | 0 | 0 | 16 |
-| 90d | 2026-09-19 | 3 | 22 | 6 | 1 | 0 | 25 |
-| last180d | 2026-06-21 | 4 | 41 | 9 | 2 | 0 | 39 |
-| 360d | 2025-12-23 | 9 | 76 | 10 | 10 | 2 | 76 |
-| last720d | 2024-12-28 | 25 | 142 | 13 | 42 | 5 | 149 |
+| 30d | 2026-11-19 | 1 | 6 | 4 | 0 | 0 | 9 |
+| last60d | 2026-10-20 | 2 | 15 | 5 | 0 | 0 | 20 |
+| 90d | 2026-09-20 | 4 | 26 | 5 | 1 | 0 | 29 |
+| last180d | 2026-06-22 | 5 | 43 | 6 | 2 | 0 | 43 |
+| 360d | 2025-12-24 | 10 | 80 | 8 | 10 | 2 | 80 |
+| last720d | 2024-12-29 | 26 | 146 | 11 | 42 | 5 | 153 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [kubelogin-darwin-amd64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-darwin-amd64.zip) | 28.4 MiB | `native/darwin/x64` |
-| [kubelogin-darwin-amd64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-darwin-amd64.zip.sha256) | 93 B | `native/darwin/x64` |
-| [kubelogin-darwin-arm64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-darwin-arm64.zip) | 25.9 MiB | `native/darwin/arm64` |
-| [kubelogin-darwin-arm64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-darwin-arm64.zip.sha256) | 93 B | `native/darwin/arm64` |
-| [kubelogin-linux-amd64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-linux-amd64.zip) | 23.3 MiB | `native/linux/x64` |
-| [kubelogin-linux-amd64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-linux-amd64.zip.sha256) | 92 B | `native/linux/x64` |
-| [kubelogin-linux-arm64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-linux-arm64.zip) | 21.1 MiB | `native/linux/arm64` |
-| [kubelogin-linux-arm64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-linux-arm64.zip.sha256) | 92 B | `native/linux/arm64` |
-| [kubelogin-linux-armv7.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-linux-armv7.zip) | 21.7 MiB | `native/linux/arm` |
-| [kubelogin-linux-armv7.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-linux-armv7.zip.sha256) | 92 B | `native/linux/arm` |
-| [kubelogin-version.txt](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-version.txt) | 7 B | `other` |
-| [kubelogin-win-amd64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-amd64.zip) | 23.6 MiB | `other` |
-| [kubelogin-win-amd64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-amd64.zip.sha256) | 90 B | `other` |
-| [kubelogin-win-arm64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-arm64.zip) | 21.2 MiB | `other` |
-| [kubelogin-win-arm64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-arm64.zip.sha256) | 90 B | `other` |
-| [kubelogin.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin.zip) | 165.2 MiB | `other` |
-| [kubelogin.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin.zip.sha256) | 80 B | `other` |
+| [kubelogin-darwin-amd64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-darwin-amd64.zip) | 28.6 MiB | `native/darwin/x64` |
+| [kubelogin-darwin-amd64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-darwin-amd64.zip.sha256) | 93 B | `native/darwin/x64` |
+| [kubelogin-darwin-arm64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-darwin-arm64.zip) | 26.0 MiB | `native/darwin/arm64` |
+| [kubelogin-darwin-arm64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-darwin-arm64.zip.sha256) | 93 B | `native/darwin/arm64` |
+| [kubelogin-linux-amd64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-linux-amd64.zip) | 23.4 MiB | `native/linux/x64` |
+| [kubelogin-linux-amd64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-linux-amd64.zip.sha256) | 92 B | `native/linux/x64` |
+| [kubelogin-linux-arm64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-linux-arm64.zip) | 21.2 MiB | `native/linux/arm64` |
+| [kubelogin-linux-arm64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-linux-arm64.zip.sha256) | 92 B | `native/linux/arm64` |
+| [kubelogin-linux-armv7.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-linux-armv7.zip) | 21.8 MiB | `native/linux/arm` |
+| [kubelogin-linux-armv7.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-linux-armv7.zip.sha256) | 92 B | `native/linux/arm` |
+| [kubelogin-version.txt](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-version.txt) | 7 B | `other` |
+| [kubelogin-win-amd64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-amd64.zip) | 23.7 MiB | `other` |
+| [kubelogin-win-amd64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-amd64.zip.sha256) | 90 B | `other` |
+| [kubelogin-win-arm64.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-arm64.zip) | 21.3 MiB | `other` |
+| [kubelogin-win-arm64.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-arm64.zip.sha256) | 90 B | `other` |
+| [kubelogin.zip](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin.zip) | 166.1 MiB | `other` |
+| [kubelogin.zip.sha256](https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin.zip.sha256) | 80 B | `other` |
 
 ## 改进这些数据
 
@@ -96,4 +96,4 @@ kubelogin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:10:09Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T05:02:51Z._
