@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 591 · **Forks**: 132 · **Open issues**: 222 · **Contributors**: 3,090
+- **Stars**: 591 · **Forks**: 132 · **Open issues**: 222 · **Contributors**: 3,086
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 6 | 4 | 0 | 0 | 9 |
-| last60d | 2026-10-21 | 2 | 15 | 5 | 0 | 0 | 17 |
-| 90d | 2026-09-21 | 4 | 25 | 5 | 1 | 0 | 27 |
-| last180d | 2026-06-23 | 5 | 42 | 6 | 2 | 0 | 42 |
-| 360d | 2025-12-25 | 10 | 80 | 8 | 10 | 2 | 80 |
-| last720d | 2024-12-30 | 26 | 142 | 11 | 42 | 5 | 153 |
+| 30d | 2026-11-21 | 1 | 6 | 4 | 0 | 0 | 9 |
+| last60d | 2026-10-22 | 2 | 14 | 5 | 0 | 0 | 17 |
+| 90d | 2026-09-22 | 4 | 23 | 5 | 1 | 0 | 27 |
+| last180d | 2026-06-24 | 4 | 41 | 6 | 2 | 0 | 42 |
+| 360d | 2025-12-26 | 10 | 80 | 8 | 10 | 2 | 80 |
+| last720d | 2024-12-31 | 26 | 142 | 11 | 42 | 5 | 148 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for kubelogin lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:54:26Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:24:51Z._
