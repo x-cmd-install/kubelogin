@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 591 · **Forks**: 134 · **Open issues**: 222 · **Contributors**: 3,090
+- **Stars**: 591 · **Forks**: 135 · **Open issues**: 222 · **Contributors**: 3,091
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 376 · **Open PRs**: 14 · **Closed issues**: 197 · **Open issues**: 25 · **Commits**: 385
+- **Releases**: 67 · **Merged PRs**: 376 · **Open PRs**: 15 · **Closed issues**: 197 · **Open issues**: 25 · **Commits**: 385
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 4 | 7 | 0 | 0 | 9 |
-| last60d | 2026-10-28 | 1 | 13 | 8 | 0 | 0 | 17 |
-| 90d | 2026-09-28 | 3 | 21 | 8 | 0 | 0 | 27 |
-| last180d | 2026-06-30 | 4 | 40 | 9 | 2 | 0 | 42 |
-| 360d | 2026-01-01 | 10 | 80 | 11 | 10 | 2 | 80 |
-| last720d | 2025-01-06 | 26 | 142 | 14 | 42 | 5 | 148 |
+| 30d | 2026-11-28 | 1 | 4 | 8 | 0 | 0 | 9 |
+| last60d | 2026-10-29 | 1 | 13 | 9 | 0 | 0 | 12 |
+| 90d | 2026-09-29 | 3 | 21 | 9 | 0 | 0 | 22 |
+| last180d | 2026-07-01 | 4 | 39 | 10 | 2 | 0 | 42 |
+| 360d | 2026-01-02 | 10 | 80 | 12 | 10 | 2 | 78 |
+| last720d | 2025-01-07 | 26 | 142 | 15 | 42 | 5 | 148 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for kubelogin lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:35:38Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:08:10Z._
